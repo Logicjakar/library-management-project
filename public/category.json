@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Computer Technology",
+    "slug": "computer",
+    "image": "https://cdn-icons-png.flaticon.com/512/3067/3067513.png"
+  },
+  {
+    "id": 2,
+    "name": "Civil Technology",
+    "slug": "civil",
+    "image": "https://cdn-icons-png.flaticon.com/512/684/684908.png"
+  },
+  {
+    "id": 3,
+    "name": "Electrical Technology",
+    "slug": "electrical",
+    "image": "https://cdn-icons-png.flaticon.com/512/1046/1046857.png"
+  },
+  {
+    "id": 4,
+    "name": "Mechanical Technology",
+    "slug": "mechanical",
+    "image": "https://cdn-icons-png.flaticon.com/512/2103/2103633.png"
+  },
+  {
+    "id": 5,
+    "name": "Electronics Technology",
+    "slug": "electronics",
+    "image": "https://cdn-icons-png.flaticon.com/512/2716/2716657.png"
+  },
+  {
+    "id": 6,
+    "name": "Power Technology",
+    "slug": "power",
+    "image": "https://cdn-icons-png.flaticon.com/512/481/481078.png"
+  },
+  {
+    "id": 7,
+    "name": "RAC Technology",
+    "slug": "rac",
+    "image": "https://cdn-icons-png.flaticon.com/512/1684/1684375.png"
+  },
+  {
+    "id": 8,
+    "name": "Textile Technology",
+    "slug": "textile",
+    "image": "https://cdn-icons-png.flaticon.com/512/2920/2920329.png"
+  }
+]

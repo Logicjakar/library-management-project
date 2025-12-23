@@ -1,0 +1,166 @@
+{
+  "Computer Technology": {
+    "1st": [
+      { "subject": "Bangla", "book": "বাংলা ভাষা ও সাহিত্য", "image": "/img/bangla.jpg", "price": 300 },
+      { "subject": "English", "book": "Basic English Grammar", "image": "/img/english.jpg", "price": 350 },
+      { "subject": "Math-I", "book": "Engineering Mathematics-I", "image": "/img/math1.jpg", "price": 400 }
+    ],
+    "2nd": [
+      { "subject": "Physics", "book": "Applied Physics", "image": "/img/physics.jpg", "price": 450 },
+      { "subject": "Chemistry", "book": "Applied Chemistry", "image": "/img/chemistry.jpg", "price": 400 }
+    ],
+    "3rd": [
+      { "subject": "Programming in C", "book": "Programming in ANSI C", "image": "/img/c.jpg", "price": 500 }
+    ],
+    "4th": [
+      { "subject": "Data Structure", "book": "Data Structure Using C", "image": "/img/dsa.jpg", "price": 480 }
+    ],
+    "5th": [
+      { "subject": "DBMS", "book": "Database System Concepts", "image": "/img/dbms.jpg", "price": 520 }
+    ],
+    "6th": [
+      { "subject": "Web Development", "book": "HTML CSS JS", "image": "/img/web.jpg", "price": 450 }
+    ],
+    "7th": [
+      { "subject": "Project-I", "book": "Project Management", "image": "/img/project.jpg", "price": 600 }
+    ],
+    "8th": [
+      { "subject": "Industrial Attachment", "book": "Industrial Training Guide", "image": "/img/industry.jpg", "price": 350 }
+    ]
+  },
+
+  "Civil Technology": {
+    "1st": [
+      { "subject": "Bangla", "book": "বাংলা ভাষা ও সাহিত্য", "image": "/img/bangla.jpg", "price": 300 }
+    ],
+    "2nd": [
+      { "subject": "Survey-I", "book": "Surveying Vol-1", "image": "/img/survey.jpg", "price": 500 }
+    ],
+    "3rd": [
+      { "subject": "Building Construction", "book": "Building Construction", "image": "/img/building.jpg", "price": 520 }
+    ],
+    "4th": [
+      { "subject": "Strength of Materials", "book": "Strength of Materials", "image": "/img/som.jpg", "price": 480 }
+    ],
+    "5th": [
+      { "subject": "Soil Mechanics", "book": "Soil Mechanics", "image": "/img/soil.jpg", "price": 450 }
+    ],
+    "6th": [
+      { "subject": "Transportation Engineering", "book": "Transportation Engineering", "image": "/img/transport.jpg", "price": 500 }
+    ],
+    "7th": [
+      { "subject": "Project-I", "book": "Civil Project Guide", "image": "/img/project.jpg", "price": 600 }
+    ],
+    "8th": [
+      { "subject": "Industrial Attachment", "book": "Industrial Training Guide", "image": "/img/industry.jpg", "price": 350 }
+    ]
+  },
+
+  "Electrical Technology": {
+    "1st": [
+      { "subject": "Basic Electricity", "book": "Basic Electrical Engineering", "image": "/img/electricity.jpg", "price": 400 }
+    ],
+    "2nd": [
+      { "subject": "Electrical Circuit", "book": "Electrical Circuits", "image": "/img/circuit.jpg", "price": 450 }
+    ],
+    "3rd": [
+      { "subject": "Electrical Machines-I", "book": "Electrical Machines", "image": "/img/machine.jpg", "price": 550 }
+    ],
+    "4th": [
+      { "subject": "Electronics", "book": "Basic Electronics", "image": "/img/electronics.jpg", "price": 500 }
+    ],
+    "5th": [
+      { "subject": "Power System", "book": "Power System Engineering", "image": "/img/power.jpg", "price": 600 }
+    ],
+    "6th": [
+      { "subject": "Control System", "book": "Control System Engineering", "image": "/img/control.jpg", "price": 550 }
+    ],
+    "7th": [
+      { "subject": "Project-I", "book": "Electrical Project Guide", "image": "/img/project.jpg", "price": 650 }
+    ],
+    "8th": [
+      { "subject": "Industrial Attachment", "book": "Industrial Training Guide", "image": "/img/industry.jpg", "price": 350 }
+    ]
+  },
+
+  "Mechanical Technology": {
+    "1st": [
+      { "subject": "Workshop Practice", "book": "Workshop Technology", "image": "/img/workshop.jpg", "price": 400 }
+    ],
+    "2nd": [
+      { "subject": "Engineering Drawing", "book": "Engineering Drawing", "image": "/img/drawing.jpg", "price": 450 }
+    ],
+    "3rd": [
+      { "subject": "Thermodynamics", "book": "Engineering Thermodynamics", "image": "/img/thermo.jpg", "price": 500 }
+    ],
+    "4th": [
+      { "subject": "Fluid Mechanics", "book": "Fluid Mechanics", "image": "/img/fluid.jpg", "price": 480 }
+    ],
+    "5th": [
+      { "subject": "Machine Design", "book": "Machine Design", "image": "/img/machine-design.jpg", "price": 520 }
+    ],
+    "6th": [
+      { "subject": "Refrigeration & AC", "book": "RAC Engineering", "image": "/img/rac.jpg", "price": 550 }
+    ],
+    "7th": [
+      { "subject": "Project-I", "book": "Mechanical Project Guide", "image": "/img/project.jpg", "price": 600 }
+    ],
+    "8th": [
+      { "subject": "Industrial Attachment", "book": "Industrial Training Guide", "image": "/img/industry.jpg", "price": 350 }
+    ]
+  },
+
+  "Electronics Technology": {
+    "1st": [
+      { "subject": "Basic Electronics", "book": "Electronic Devices", "image": "/img/electronics.jpg", "price": 450 }
+    ],
+    "2nd": [
+      { "subject": "Analog Electronics", "book": "Analog Circuits", "image": "/img/analog.jpg", "price": 480 }
+    ],
+    "3rd": [
+      { "subject": "Digital Electronics", "book": "Digital Electronics", "image": "/img/digital.jpg", "price": 500 }
+    ],
+    "4th": [
+      { "subject": "Microcontroller", "book": "8051 Microcontroller", "image": "/img/micro.jpg", "price": 520 }
+    ],
+    "5th": [
+      { "subject": "Communication System", "book": "Communication Engineering", "image": "/img/comm.jpg", "price": 550 }
+    ],
+    "6th": [
+      { "subject": "Embedded System", "book": "Embedded Systems", "image": "/img/embed.jpg", "price": 600 }
+    ],
+    "7th": [
+      { "subject": "Project-I", "book": "Electronics Project Guide", "image": "/img/project.jpg", "price": 650 }
+    ],
+    "8th": [
+      { "subject": "Industrial Attachment", "book": "Industrial Training Guide", "image": "/img/industry.jpg", "price": 350 }
+    ]
+  },
+
+  "RAC Technology": {
+    "1st": [
+      { "subject": "Thermodynamics", "book": "Basic Thermodynamics", "image": "/img/thermo.jpg", "price": 450 }
+    ],
+    "2nd": [
+      { "subject": "Basic Electricity", "book": "Electrical Basics", "image": "/img/electricity.jpg", "price": 400 }
+    ],
+    "3rd": [
+      { "subject": "Refrigeration", "book": "Refrigeration Engineering", "image": "/img/refrigeration.jpg", "price": 500 }
+    ],
+    "4th": [
+      { "subject": "Air Conditioning", "book": "Air Conditioning", "image": "/img/ac.jpg", "price": 520 }
+    ],
+    "5th": [
+      { "subject": "Cooling Load", "book": "Cooling Load Calculation", "image": "/img/cooling.jpg", "price": 480 }
+    ],
+    "6th": [
+      { "subject": "HVAC System", "book": "HVAC Engineering", "image": "/img/hvac.jpg", "price": 550 }
+    ],
+    "7th": [
+      { "subject": "Project-I", "book": "RAC Project Guide", "image": "/img/project.jpg", "price": 600 }
+    ],
+    "8th": [
+      { "subject": "Industrial Attachment", "book": "Industrial Training Guide", "image": "/img/industry.jpg", "price": 350 }
+    ]
+  }
+}
