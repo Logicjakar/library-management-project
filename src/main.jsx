@@ -13,6 +13,7 @@ import BookShop from './Page/BookShop/BookShop.jsx';
 import Contact from './Page/Contact/Contact.jsx';
 import Books from './Page/Books/Books.jsx';
 import Hero from './Page/Home/HomeComponents/Hero.jsx';
+import SingleProductPage from './Components/SharedComponents/SingleProductPage.jsx';
 
 const router = createBrowserRouter([
   {
@@ -27,6 +28,8 @@ const router = createBrowserRouter([
       { path: "BookShop", element: <BookShop></BookShop> },
       { path: "Contact", element: <Contact></Contact> },
       { path: "Books", element: <Books></Books> },
+      
+
 
     ],
   },

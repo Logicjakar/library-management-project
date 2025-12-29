@@ -1,50 +1,32 @@
 [
   {
     "id": 1,
-    "name": "Computer Technology",
-    "slug": "computer",
-    "image": "https://cdn-icons-png.flaticon.com/512/3067/3067513.png"
+    "name": "Tech Books",
+    "slug": "tech-books",
+    "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": 2,
-    "name": "Civil Technology",
-    "slug": "civil",
-    "image": "https://cdn-icons-png.flaticon.com/512/684/684908.png"
+    "name": "Study Books",
+    "slug": "study-books",
+    "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": 3,
-    "name": "Electrical Technology",
-    "slug": "electrical",
-    "image": "https://cdn-icons-png.flaticon.com/512/1046/1046857.png"
+    "name": "Story & Novel",
+    "slug": "story-novel",
+    "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": 4,
-    "name": "Mechanical Technology",
-    "slug": "mechanical",
-    "image": "https://cdn-icons-png.flaticon.com/512/2103/2103633.png"
+    "name": "Language Books",
+    "slug": "language-books",
+    "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": 5,
-    "name": "Electronics Technology",
-    "slug": "electronics",
-    "image": "https://cdn-icons-png.flaticon.com/512/2716/2716657.png"
-  },
-  {
-    "id": 6,
-    "name": "Power Technology",
-    "slug": "power",
-    "image": "https://cdn-icons-png.flaticon.com/512/481/481078.png"
-  },
-  {
-    "id": 7,
-    "name": "RAC Technology",
-    "slug": "rac",
-    "image": "https://cdn-icons-png.flaticon.com/512/1684/1684375.png"
-  },
-  {
-    "id": 8,
-    "name": "Textile Technology",
-    "slug": "textile",
-    "image": "https://cdn-icons-png.flaticon.com/512/2920/2920329.png"
+    "name": "Motivation",
+    "slug": "motivation",
+    "image": "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=80"
   }
 ]
